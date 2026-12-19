@@ -1,16 +1,16 @@
-# F0RCES DEVELOPMENTS
+# ASTRA DEVELOPMENTS
 
-### Your vision. Our development.
+### Building beyond expectations.
 
-Welcome to my GitHub profile!
+Welcome to Astra Developments.
+
+I'm a developer focused on creating custom FiveM resources, modern user interfaces and web-based solutions. I enjoy turning ideas into functional, polished products with attention to detail, performance and design.
+
+I'm constantly improving my skills, exploring new technologies and building projects that push my development further.
 
 ## About Me
 
-I'm a developer focused on FiveM development and web technologies. I enjoy building custom scripts, developing modern user interfaces and creating unique solutions for gaming communities.
-
-I'm always looking to improve my skills, explore new technologies and take on new development challenges.
-
-### My Skills & Technologies
+### Skills & Technologies
 
 **Languages**
 - Lua
@@ -22,39 +22,42 @@ I'm always looking to improve my skills, explore new technologies and take on ne
 **Development**
 - FiveM Resource Development
 - NUI Development
-- Custom UI Design
-- ox_lib & ox_inventory Integration
+- Custom UI/UX Design
+- ESX & ox_lib Integration
+- ox_inventory Integration
 - Frontend Development
 - Resource Optimization
 
-## F0rces Developments
+## Astra Developments
 
-F0rces Developments is my personal development brand, focused on creating custom FiveM resources and modern web solutions.
+Astra Developments is an independent development brand focused on building custom FiveM resources, modern interfaces and web solutions.
 
-The goal is to deliver functional, well-designed and reliable products while continuously pushing the quality of my work.
+Our goal is to create reliable, well-designed and innovative products that combine functionality with a premium user experience.
 
 **Focus Areas**
 - Custom FiveM Resources
 - FiveM NUI Interfaces
 - ESX & ox Integrations
 - Web Development
-- Custom Solutions
+- Custom Software Solutions
 
 ## Current Projects
-- Thermosbomb script for FiveM integrated with OX. Works on many dispatch scripts.
+
+- Thermosbomb — FiveM resource with ox_inventory integration and dispatch compatibility.
+- Astra Announcements — Standalone FiveM announcement system.
 - Custom FiveM resources
 - NUI interface development
 - Web development projects
 
 More projects coming soon.
 
-## Connect With Me
+## Connect
 
 - GitHub: [@f0rces00](https://github.com/f0rces00)
 
 ---
 
 <p align="center">
-  <strong>F0RCES DEVELOPMENTS</strong><br>
-  Your vision. Our development.
+  <strong>ASTRA DEVELOPMENTS</strong><br>
+  Building beyond expectations.
 </p>
