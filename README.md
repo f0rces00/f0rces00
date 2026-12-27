@@ -1,63 +1,32 @@
-# ASTRA DEVELOPMENTS
+<h1 align="center">hey there 👋, CEO of Astra Developments</h1>
 
-### Building beyond expectations.
+###
 
-Welcome to Astra Developments.
+<h3 align="left">🛠 Language and tools</h3>
 
-I'm a developer focused on creating custom FiveM resources, modern user interfaces and web-based solutions. I enjoy turning ideas into functional, polished products with attention to detail, performance and design.
+###
 
-I'm constantly improving my skills, exploring new technologies and building projects that push my development further.
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="40" alt="lua logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+</div>
 
-## About Me
+###
 
-### Skills & Technologies
+<h3 align="left">🔥   My Stats :</h3>
 
-**Languages**
-- Lua
-- JavaScript
-- C++
-- HTML5
-- CSS3
+###
 
-**Development**
-- FiveM Resource Development
-- NUI Development
-- Custom UI/UX Design
-- ESX & ox_lib Integration
-- ox_inventory Integration
-- Frontend Development
-- Resource Optimization
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Bula-jpg&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
 
-## Astra Developments
+###
 
-Astra Developments is an independent development brand focused on building custom FiveM resources, modern interfaces and web solutions.
-
-Our goal is to create reliable, well-designed and innovative products that combine functionality with a premium user experience.
-
-**Focus Areas**
-- Custom FiveM Resources
-- FiveM NUI Interfaces
-- ESX & ox Integrations
-- Web Development
-- Custom Software Solutions
-
-## Current Projects
-
-- Thermosbomb — FiveM resource with ox_inventory integration and dispatch compatibility.
-- Astra Announcements — Standalone FiveM announcement system.
-- Custom FiveM resources
-- NUI interface development
-- Web development projects
-
-More projects coming soon.
-
-## Connect
-
-- GitHub: [@f0rces00](https://github.com/f0rces00)
-
----
-
-<p align="center">
-  <strong>ASTRA DEVELOPMENTS</strong><br>
-  Building beyond expectations.
-</p>
